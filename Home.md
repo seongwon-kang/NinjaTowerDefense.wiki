@@ -1,6 +1,6 @@
 
 ## Project Overview
-- [Vision](project-overview/Vision.md)
-- [Goals](project-overview/Goals.md)
-- [Target Audience](project-overview/Target-Audience.md)
-- [Team](project-overview/Team.md)
+- [Vision](project-overview/Vision)
+- [Goals](project-overview/Goals)
+- [Target Audience](project-overview/Target-Audience)
+- [Team](project-overview/Team)
